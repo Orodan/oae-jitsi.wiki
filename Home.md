@@ -69,4 +69,4 @@ To launch them, you need to be in the root directory of Hilary and write
 
 `grunt test-module:oae-jitsi`
 
-Your terminal will then display all the tests processed.
+Your terminal will then display all the tests processed and it should end with no errors.
