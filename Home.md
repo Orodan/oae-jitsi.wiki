@@ -45,7 +45,7 @@ You can configure two things in the oae-jitsi module :
 * the default visibility when you create a new meeting.
 * the address to communicate with a Jitsi server. By default, it will communicate with the jitsi server you can find at https://meet.jit.si/.
 
-This configuration is accessible at the [meeting.js](https://github.com/Orodan/oae-jitsi/blob/master/config/meeting.js) file.
+This configuration is accessible at the [meeting.js](https://github.com/Orodan/oae-jitsi/blob/master/config/meeting.js) file, in the [config](https://github.com/Orodan/oae-jitsi/tree/master/config) folder.
 
 # Activities
 
@@ -70,3 +70,4 @@ To launch them, you need to be in the root directory of Hilary and write
 `grunt test-module:oae-jitsi`
 
 Your terminal will then display all the tests processed and it should end with no errors.
+If you want to take a look at the tests, they are all defined in the [tests](https://github.com/Orodan/oae-jitsi/tree/master/tests) folder.
