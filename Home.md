@@ -29,7 +29,7 @@ A meeting is described by the following model :
 
 # Functionalities
 
-The oae-jitsi module allow you to create a new meeting, to manage it's access (add, update or delete members and managers), to retrieve and to delete it. All of these functionalities are exposed through a Rest api you can find on the [rest.js file](https://github.com/Orodan/oae-jitsi/blob/master/lib/rest.js).
+The oae-jitsi module allow you to create a new meeting, to manage it's access (add, update or delete members and managers), to retrieve and to delete it. All of these functionalities are exposed through a Rest api you can find on the [here](https://github.com/Orodan/oae-jitsi/blob/master/lib/rest.js).
 
 # Organization
 
