@@ -5,7 +5,7 @@ You can find more information on Jitsi [here](https://jitsi.org/).
 
 # Tables required
 
-The oae-jitsi module requires one additional table in Apache Cassandra, names "MeetingsJitsi". It's goal is to save a meeting in database. The creation of this table is made by the file "init.js".
+The oae-jitsi module requires one additional table in Apache Cassandra, names "MeetingsJitsi". It's goal is to save a meeting in database. The creation of this table is made by the file [init.js](https://github.com/Orodan/oae-jitsi/blob/master/lib/init.js).
 
 # Model
 
