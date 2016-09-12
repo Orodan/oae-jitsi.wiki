@@ -1,6 +1,7 @@
 # Presentation
 
-The oae-jitsi module is in charge of a new type of resource in OAE : meetings. A meeting is an object representing a room in which people can connect and make a videoconference.
+The oae-jitsi module is in charge of a new type of resource in OAE : meetings. A meeting is an object representing a room in which people can connect and make a videoconference. To do so, it uses a Jitsi server.
+You can find more information on Jitsi [here](https://jitsi.org/).
 
 # Tables required
 
@@ -39,6 +40,10 @@ Functionalities in an Hilary module are organized with the following pattern :
 * A [dao.js](https://github.com/Orodan/oae-jitsi/blob/master/lib/internal/dao.js) file defines all the low-level functions that are called by the module api to interact with the database.
 
 # Configuration
+
+You can configure two things in the oae-jitsi module :
+* the default visibility when you create a new meeting.
+* the address to communicate with a Jitsi server. By default, it will communicate with the jitsi server you can find at (https://meet.jit.si/).
 
 # Activities
 
