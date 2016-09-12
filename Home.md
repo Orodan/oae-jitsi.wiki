@@ -43,11 +43,19 @@ Functionalities in an Hilary module are organized with the following pattern :
 
 You can configure two things in the oae-jitsi module :
 * the default visibility when you create a new meeting.
-* the address to communicate with a Jitsi server. By default, it will communicate with the jitsi server you can find at (https://meet.jit.si/).
+* the address to communicate with a Jitsi server. By default, it will communicate with the jitsi server you can find at https://meet.jit.si/.
 
 # Activities
 
+Many actions of the user about meetings will generate an activity. You can find all the events referenced and all the activities generated in the [constants.js](https://github.com/Orodan/oae-jitsi/blob/master/lib/constants.js) file.
+The events are fired most of the time when an api function finished it's job. How to listen to these events and how are configured the activities are defined in the [activity.js](https://github.com/Orodan/oae-jitsi/blob/master/lib/activity.js) file.
+
 # Meetings library
 
+Every user and group have their own meetings library. It allows to distinguish meetings from other resources like 
+a link or a text document for example.
+You can find how the library is defined in the [library.js](https://github.com/Orodan/oae-jitsi/blob/master/lib/library.js) file.
 
+# Meetings search
 
+To finish, every time a meeting is created or updated one way or another, it is indexed. This way, you can look for meetings using key words. You can find the corresponding code in the [search.js](https://github.com/Orodan/oae-jitsi/blob/master/lib/search.js) file.
