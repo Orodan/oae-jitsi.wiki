@@ -31,6 +31,8 @@ A meeting is described by the following model :
 
 The oae-jitsi module allow you to create a new meeting, to manage it's access (add, update or delete members and managers), to retrieve and to delete it. All of these functionalities are exposed through a Rest api you can find on the [rest.js file](https://github.com/Orodan/oae-jitsi/blob/master/lib/rest.js).
 
+# Organization
+
 Functionalities in an Hilary module are organized with the following pattern :
 * A [rest.js](https://github.com/Orodan/oae-jitsi/blob/master/lib/rest.js) file defines all the rest endpoints the module exposes.
 * A [api.js](https://github.com/Orodan/oae-jitsi/blob/master/lib/api.js) file defines all the api functions that are called through the Rest api.
